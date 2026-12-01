@@ -1,4 +1,4 @@
-# One-click public deploy: https://render.com/deploy?repo=https://github.com/Zawaer/haggle
+# One-click public deploy: https://render.com/deploy?repo=https://github.com/toivokallio/haggle
 # Render asks for the two secret keys during setup; they are never stored in the repo.
 services:
   - type: web

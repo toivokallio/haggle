@@ -8,7 +8,7 @@ You approve the opening messages, then choose whether to confirm a deal.
 Install once in your terminal:
 
 ```sh
-gemini extensions install https://github.com/Zawaer/haggle
+gemini extensions install https://github.com/toivokallio/haggle
 ```
 
 For an existing installation, run `gemini extensions update haggle`. Restart Gemini CLI afterward.
@@ -28,7 +28,7 @@ specific deal to confirm. You can also say “check progress” or provide an ex
 In Claude Code:
 
 ```text
-/plugin marketplace add Zawaer/haggle
+/plugin marketplace add toivokallio/haggle
 /plugin install haggle@haggle-marketplace
 ```
 

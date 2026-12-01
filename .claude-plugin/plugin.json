@@ -5,7 +5,7 @@
   "author": {
     "name": "Zawaer"
   },
-  "repository": "https://github.com/Zawaer/haggle",
+  "repository": "https://github.com/toivokallio/haggle",
   "keywords": ["shopping", "second-hand", "negotiation", "mockbay"],
   "mcpServers": {
     "haggle": {

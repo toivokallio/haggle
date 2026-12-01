@@ -38,10 +38,10 @@ Add `?replay=1` to watch a recorded hunt.
 
 ```bash
 # Gemini CLI (extension: MCP connection + shopping skill + /haggle command)
-gemini extensions install https://github.com/Zawaer/haggle
+gemini extensions install https://github.com/toivokallio/haggle
 
 # Claude Code (plugin: MCP connection + shopping skill)
-claude plugin marketplace add Zawaer/haggle
+claude plugin marketplace add toivokallio/haggle
 claude plugin install haggle@haggle-marketplace --scope user
 
 # or add the MCP server directly
