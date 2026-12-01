@@ -2,7 +2,7 @@
   "name": "haggle-marketplace",
   "description": "Install Haggle's shopping skill and hosted MCP connection for Claude Code.",
   "owner": {
-    "name": "Zawaer"
+    "name": "toivokallio"
   },
   "plugins": [
     {
